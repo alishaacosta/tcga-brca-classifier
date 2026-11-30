@@ -32,9 +32,9 @@ The Cancer Genome Atlas Breast Invasive Carcinoma Collection, bulk RNA-seq gene-
 
 Full tables are in `results/03_tumor_normal/` and `results/04_PAM50/`
 ## Confusion Matricies
-!(tcga-brca-classifier/results/03_tumor_normal/Tumor_normal_CM.png)
+![Tumor vs normal confusion matrix](results/03_tumor_normal/Tumor_normal_CM.png)
 
-!(tcga-brca-classifier/results/04_pam50/PAM50_CM.png)
+![PAM50 confusion matrix](results/04_PAM50/PAM50_CM.png)
 
 ## Repository structure
 
