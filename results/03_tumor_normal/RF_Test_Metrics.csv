@@ -1,0 +1,6 @@
+.metric,.estimator,.estimate,.config
+accuracy,binary,0.9702970297029703,pre0_mod0_post0
+sensitivity,binary,0.996415770609319,pre0_mod0_post0
+specificity,binary,0.6666666666666666,pre0_mod0_post0
+f_meas,binary,0.984070796460177,pre0_mod0_post0
+roc_auc,binary,0.9905913978494624,pre0_mod0_post0

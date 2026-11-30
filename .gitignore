@@ -1,0 +1,17 @@
+# Data: downloaded or generated but not committed
+data/raw/
+data/processed/
+MANIFEST.txt
+*.tar.gz
+
+# Models
+results/**/*.rds
+
+# R and RStudio files
+.Rhistory
+.RData
+.Ruserdata
+.Rproj.user/
+
+# Logs
+logs/

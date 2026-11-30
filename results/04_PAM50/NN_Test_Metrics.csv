@@ -1,0 +1,6 @@
+.metric,.estimator,.estimate,.config
+accuracy,multiclass,0.9320754716981132,pre0_mod0_post0
+sensitivity,macro,0.9276368760064412,pre0_mod0_post0
+specificity,macro,0.9734822765352596,pre0_mod0_post0
+f_meas,macro,0.9265394773422296,pre0_mod0_post0
+roc_auc,hand_till,0.9934217883342279,pre0_mod0_post0
